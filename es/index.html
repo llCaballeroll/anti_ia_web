@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>Anti-IA · Retos de programación: gánale a la IA</title>
+  <meta name="description" content="Retos de programación para programadores. Lee Python y JavaScript, encuentra el bug y compite contra la IA. 120 niveles, 200 de Compila, commit diario y Hotfix. Gratis en iPhone y Android.">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://llcaballeroll.github.io/anti_ia_web/es/">
+  <link rel="alternate" hreflang="en" href="https://llcaballeroll.github.io/anti_ia_web/">
+  <link rel="alternate" hreflang="es" href="https://llcaballeroll.github.io/anti_ia_web/es/">
+  <link rel="alternate" hreflang="x-default" href="https://llcaballeroll.github.io/anti_ia_web/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Anti-IA">
+  <meta property="og:title" content="Anti-IA · Retos de programación: gánale a la IA">
+  <meta property="og:description" content="Lee el código, encuentra el bug, gánale a la máquina. Retos de programación en Python y JavaScript para iPhone y Android.">
+  <meta property="og:url" content="https://llcaballeroll.github.io/anti_ia_web/es/">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:image" content="https://llcaballeroll.github.io/anti_ia_web/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/icon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="../assets/img/icon-192.png">
+  <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="preload" as="image" href="../assets/img/shots/es-level-760.webp" fetchpriority="high">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Anti-IA",
+    "operatingSystem": "iOS, Android",
+    "applicationCategory": "GameApplication",
+    "inLanguage": "es",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "author": { "@type": "Person", "name": "Luis Angel Caballero Jardón" },
+    "image": "https://llcaballeroll.github.io/anti_ia_web/assets/img/icon-512.png"
+  }
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="nav">
+    <nav class="wrap nav-inner" aria-label="Principal">
+      <a class="brand" href="./"><img src="../assets/img/icon-180.png" alt="" width="28" height="28">anti<span class="dash">-</span>IA</a>
+      <div class="nav-links">
+        <a href="#niveles">Niveles</a>
+        <a href="#vs-ia">VS IA</a>
+        <a href="#modos">Modos</a>
+        <a href="support.html">Soporte</a>
+        <a href="../" hreflang="en" lang="en">English</a>
+      </div>
+      <a class="btn" href="#descargar" data-smart-download>Descargar</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Héroe -->
+    <section class="tile dark glow" aria-labelledby="hero-title">
+      <div class="wrap">
+        <p class="eyebrow">retos de programación · Python y JavaScript</p>
+        <h1 id="hero-title" class="display reveal">Lee el código.<br><span class="hl">Gánale a la máquina.</span></h1>
+        <p class="lead reveal">Sin autocompletar ni copilotos. Solo tú, el código y una IA que quiere resolverlo primero.</p>
+        <div class="btn-row reveal">
+          <a class="btn" href="#descargar">Descarga gratis</a>
+          <a class="btn ghost" href="#niveles">Más información</a>
+        </div>
+
+        <figure class="ide reveal" role="img" aria-label="Un reto en Python: a = 4, b = a + 3, a = b * 2, print(a - b). La terminal imprime 7: tres estrellas.">
+          <div class="ide-bar" aria-hidden="true"><i></i><i></i><i></i><span>variables/level_007.py</span></div>
+          <pre><code><span class="l"><span class="com"># ¿Qué imprime este código?</span></span><span class="l">a = <span class="num">4</span></span><span class="l">b = a + <span class="num">3</span></span><span class="l">a = b * <span class="num">2</span></span><span class="l"><span class="fn">print</span>(a - b)</span></code></pre>
+          <div class="term"><span aria-hidden="true">~ $ </span>python3 level_007.py<br><b>7</b> <span class="ok">✓ 3 estrellas</span> <span class="cursor" aria-hidden="true"></span></div>
+        </figure>
+      </div>
+      <div class="stage crop">
+        <img class="screen side" src="../assets/img/shots/es-home-380.webp" srcset="../assets/img/shots/es-home-380.webp 380w, ../assets/img/shots/es-home-760.webp 760w" sizes="(max-width: 640px) 0px, 240px" alt="Pantalla de inicio en IDE Negro: tu rango dev, continuar, VS IA y los modos de juego" width="380" height="826" loading="lazy">
+        <img class="screen" src="../assets/img/shots/es-level-760.webp" srcset="../assets/img/shots/es-level-380.webp 380w, ../assets/img/shots/es-level-760.webp 760w" sizes="(max-width: 640px) 72vw, 300px" alt="Un nivel en IDE Blanco: un bucle corto en Python con números de línea, la pregunta «¿Qué imprime este código?» y un teclado numérico" width="760" height="1651" fetchpriority="high">
+        <img class="screen side" src="../assets/img/shots/es-versus-380.webp" srcset="../assets/img/shots/es-versus-380.webp 380w, ../assets/img/shots/es-versus-760.webp 760w" sizes="(max-width: 640px) 0px, 240px" alt="Una ronda de VS IA contra Senior.ai con los comodines Cortar Wi-Fi y 50/50" width="380" height="826" loading="lazy">
+      </div>
+    </section>
+
+    <!-- Cómo se juega -->
+    <section class="tile alt" aria-labelledby="play-title">
+      <div class="wrap pad-b">
+        <p class="eyebrow">cómo se juega</p>
+        <h2 id="play-title" class="headline reveal">Piensa como dev.<br>Responde como dev.</h2>
+        <ol class="steps reveal">
+          <li><strong>¿Qué imprime?</strong> <span>Sigue cada variable en tu cabeza y escribe la salida.</span></li>
+          <li><strong>Encuentra el bug.</strong> <span>Toca la línea que rompe el programa.</span></li>
+          <li><strong>Ordénalo.</strong> <span>Las líneas están revueltas. Acomódalas para que el código funcione.</span></li>
+          <li><strong>Big-O.</strong> <span>Elige la complejidad: <code>O(n)</code>, <code>O(log n)</code>, <code>O(n²)</code>…</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Niveles -->
+    <section id="niveles" class="tile" aria-labelledby="levels-title">
+      <div class="wrap">
+        <p class="eyebrow">120 niveles · 6 carpetas</p>
+        <h2 id="levels-title" class="headline reveal">De <code class="hl">a = 1</code><br>a la Singularidad.</h2>
+        <p class="lead reveal">Bucles, listas, recursión, closures, trucos con bits y algoritmos clásicos. Hasta 3 estrellas por nivel, con pistas y soluciones si te atoras.</p>
+        <ul class="tree reveal" aria-label="Carpetas de niveles">
+          <li><span>variables/</span><span>variables y operadores</span></li>
+          <li><span>control/</span><span>condiciones y bucles</span></li>
+          <li><span>collections/</span><span>listas, strings y diccionarios</span></li>
+          <li><span>functions/</span><span>funciones y recursión</span></li>
+          <li><span>bits/</span><span>bits y complejidad</span></li>
+          <li><span>algorithms/</span><span>algoritmos</span></li>
+        </ul>
+        <ul class="uses reveal">
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M9 10h.01M15 10h.01M9 15c2 1.5 4 1.5 6 0"/></svg></span><strong>Detecta la alucinación</strong><span>La IA jura que esa función existe. ¿Seguro?</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/><path d="m16 15 4 4M20 15l-4 4"/></svg></span><strong>Atrapa la inyección de prompts</strong><span>Encuentra la línea que esconde órdenes para el modelo.</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><strong>Un juego con IA local</strong><span>Elige el prompt que de verdad lo arma.</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="5"/></svg></span><strong>Jefe final</strong><span>Cada 10 niveles hay un guiño a la IA. El último es la Singularidad.</span></li>
+        </ul>
+      </div>
+      <div class="stage crop">
+        <img class="screen" src="../assets/img/shots/es-levels-760.webp" srcset="../assets/img/shots/es-levels-380.webp 380w, ../assets/img/shots/es-levels-760.webp 760w" sizes="(max-width: 640px) 72vw, 300px" alt="El explorador de niveles: carpetas, estrellas por nivel y avance" width="760" height="1651" loading="lazy">
+      </div>
+    </section>
+
+    <!-- VS IA -->
+    <section id="vs-ia" class="tile dark versus" aria-labelledby="versus-title">
+      <div class="wrap">
+        <p class="eyebrow">vs_ia.exe</p>
+        <h2 id="versus-title" class="headline reveal">El mismo reto.<br>¿Quién responde primero?</h2>
+        <p class="lead reveal">Compite contra la IA al mejor de 5. Piensa, escribe, presume… y falla cuando pierde.</p>
+        <ul class="rivals reveal">
+          <li><span class="name">Becario.ai</span><br><span class="lvl easy">Fácil</span><p>Entusiasta, algo lento y a veces se equivoca muy seguro de sí.</p></li>
+          <li><span class="name">Senior.ai</span><br><span class="lvl mid">Medio</span><p>Rápido, preciso y un poco presumido.</p></li>
+          <li><span class="name">Singularidad</span><br><span class="lvl hard">Difícil</span><p>Casi no necesita pensar. Tú sí.</p></li>
+        </ul>
+        <ul class="uses reveal">
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><path d="M3 3l18 18"/></svg></span><strong>Cortar Wi-Fi</strong><span>Congela a la IA unos segundos.</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v16"/></svg></span><strong>50/50</strong><span>Quita dos respuestas incorrectas.</span></li>
+        </ul>
+      </div>
+      <div class="stage crop">
+        <img class="screen" src="../assets/img/shots/es-versus-760.webp" srcset="../assets/img/shots/es-versus-380.webp 380w, ../assets/img/shots/es-versus-760.webp 760w" sizes="(max-width: 640px) 72vw, 300px" alt="Marcador contra Senior.ai en la ronda 4, con la IA escribiendo su respuesta" width="760" height="1651" loading="lazy">
+      </div>
+    </section>
+
+    <!-- Más modos -->
+    <section id="modos" class="tile alt" aria-labelledby="modes-title">
+      <div class="wrap">
+        <p class="eyebrow">más formas de jugar</p>
+        <h2 id="modes-title" class="headline reveal">Compila. Haz commit.<br>Sube el hotfix.</h2>
+        <ul class="uses reveal">
+          <li><p class="file">compile.py</p><strong>Compila</strong><span>200 niveles: llena los huecos con fichas hasta que el test pase.</span></li>
+          <li><p class="file">daily_commit</p><strong>Commit diario</strong><span>Un reto difícil cada día y una gráfica de contribuciones para mantener tu racha en verde.</span></li>
+          <li><p class="file">hotfix.sh</p><strong>Hotfix</strong><span>Producción está caída. Arregla todos los bugs que puedas en 60 segundos.</span></li>
+          <li><p class="file">rank.md</p><strong>Tu rango dev</strong><span>De Becario a 10x, con un radar de habilidades para compartir. Y 15 logros.</span></li>
+        </ul>
+      </div>
+      <div class="stage crop">
+        <img class="screen side" src="../assets/img/shots/es-compile-380.webp" srcset="../assets/img/shots/es-compile-380.webp 380w, ../assets/img/shots/es-compile-760.webp 760w" sizes="(max-width: 640px) 0px, 240px" alt="Compila: fichas para llenar los huecos de una función hasta que el test pase" width="380" height="826" loading="lazy">
+        <img class="screen" src="../assets/img/shots/es-daily-760.webp" srcset="../assets/img/shots/es-daily-380.webp 380w, ../assets/img/shots/es-daily-760.webp 760w" sizes="(max-width: 640px) 72vw, 300px" alt="Commit diario: racha, commits y gráfica de contribuciones" width="760" height="1651" loading="lazy">
+        <img class="screen side" src="../assets/img/shots/es-hotfix-380.webp" srcset="../assets/img/shots/es-hotfix-380.webp 380w, ../assets/img/shots/es-hotfix-760.webp 760w" sizes="(max-width: 640px) 0px, 240px" alt="Hotfix: la cuenta regresiva, un combo y un reto para responder rápido" width="380" height="826" loading="lazy">
+      </div>
+    </section>
+
+    <!-- IDE Negro / IDE Blanco -->
+    <section aria-label="Diseñado como un IDE: temas IDE Negro e IDE Blanco">
+      <div class="split">
+        <div class="half black">
+          <p class="eyebrow">tema</p>
+          <h3>IDE Negro</h3>
+          <p>Para las desveladas. Resaltado de sintaxis, números de línea, terminal y barra de estado.</p>
+          <div class="mini" aria-hidden="true">
+            <pre><code><span class="kw">const</span> xs = [<span class="num">3</span>, <span class="num">1</span>, <span class="num">2</span>];
+<span class="kw">const</span> ys = xs.<span class="fn">map</span>(x =&gt; x * <span class="num">2</span>);
+console.<span class="fn">log</span>(ys[<span class="num">1</span>]);</code></pre>
+            <div class="bar">⌥ main · ✓ 47/120 · UTF-8</div>
+          </div>
+        </div>
+        <div class="half white">
+          <p class="eyebrow">tema</p>
+          <h3>IDE Blanco</h3>
+          <p>Claro y limpio para el día. El mismo editor, el mismo enfoque.</p>
+          <div class="mini" aria-hidden="true">
+            <pre><code><span class="kw">def</span> <span class="fn">f</span>(n):
+    <span class="kw">return</span> n <span class="kw">if</span> n &lt; <span class="num">2</span> <span class="kw">else</span> <span class="fn">f</span>(n-<span class="num">1</span>) + <span class="fn">f</span>(n-<span class="num">2</span>)
+<span class="fn">print</span>(<span class="fn">f</span>(<span class="num">6</span>))</code></pre>
+            <div class="bar">⌥ main · ✓ 47/120 · UTF-8</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cifras -->
+    <section class="tile dark" aria-labelledby="facts-title">
+      <div class="wrap pad-b">
+        <p class="eyebrow">en resumen</p>
+        <h2 id="facts-title" class="headline reveal">Mucho código<br>por leer.</h2>
+        <div class="facts reveal">
+          <div><b>120</b><span>niveles de retos</span></div>
+          <div><b>200</b><span>niveles de Compila</span></div>
+          <div><b>60s</b><span>para subir un Hotfix</span></div>
+          <div><b>16</b><span>idiomas</span></div>
+        </div>
+        <p class="note">Música, sonidos y vibración originales. Sin cuenta y sin internet para jugar.</p>
+      </div>
+    </section>
+
+    <!-- Galería -->
+    <section class="tile" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <h2 id="gallery-title" class="headline">Míralo de cerca.</h2>
+      </div>
+      <div class="gallery">
+        <div class="gallery-track" tabindex="0" role="group" aria-label="Capturas, desliza de lado">
+          <figure><img class="screen" src="../assets/img/shots/es-home-380.webp" alt="" width="380" height="826" loading="lazy"><figcaption>Inicio</figcaption></figure>
+          <figure><img class="screen" src="../assets/img/shots/es-level-380.webp" alt="" width="380" height="826" loading="lazy"><figcaption>¿Qué imprime?</figcaption></figure>
+          <figure><img class="screen" src="../assets/img/shots/es-versus-380.webp" alt="" width="380" height="826" loading="lazy"><figcaption>VS IA</figcaption></figure>
+          <figure><img class="screen" src="../assets/img/shots/es-compile-380.webp" alt="" width="380" height="826" loading="lazy"><figcaption>Compila</figcaption></figure>
+          <figure><img class="screen" src="../assets/img/shots/es-hotfix-380.webp" alt="" width="380" height="826" loading="lazy"><figcaption>Hotfix</figcaption></figure>
+          <figure><img class="screen" src="../assets/img/shots/es-daily-380.webp" alt="" width="380" height="826" loading="lazy"><figcaption>Commit diario</figcaption></figure>
+          <figure><img class="screen" src="../assets/img/shots/es-rank-380.webp" alt="" width="380" height="826" loading="lazy"><figcaption>Tu rango dev</figcaption></figure>
+          <figure><img class="screen" src="../assets/img/shots/es-levels-380.webp" alt="" width="380" height="826" loading="lazy"><figcaption>120 niveles</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacidad -->
+    <section class="tile alt" aria-labelledby="privacy-title">
+      <div class="wrap pad-b">
+        <p class="eyebrow">privacidad</p>
+        <h2 id="privacy-title" class="headline reveal">Tu avance se queda<br>en tu teléfono.</h2>
+        <ul class="privacy-points reveal">
+          <li><strong>Sin cuenta.</strong> Sin registro, sin nombre, correo ni teléfono.</li>
+          <li><strong>Guardado en el dispositivo.</strong> Niveles, estrellas, tokens, rachas y logros viven solo en tu teléfono.</li>
+          <li><strong>Funciona sin internet.</strong> No necesitas conexión para jugar.</li>
+          <li><strong>Tú decides.</strong> El consentimiento de anuncios se cambia cuando quieras en Ajustes → Privacidad de anuncios.</li>
+        </ul>
+        <p class="note">Anti-IA es gratis con anuncios: un banner mientras resuelves y un anuncio al volver a la app. Los videos opcionales te dan tokens gratis. Compras dentro de la app: paquetes de tokens (para pistas, soluciones y comodines) y Quitar anuncios. Los precios se muestran en la app en tu moneda local.</p>
+        <p style="margin-top:24px"><a href="privacy.html">Lee la política de privacidad</a></p>
+      </div>
+    </section>
+
+    <!-- Descargar -->
+    <section id="descargar" class="tile dark glow" aria-labelledby="get-title">
+      <div class="wrap pad-b">
+        <p class="eyebrow">iPhone · Android</p>
+        <h2 id="get-title" class="headline reveal">¿Todavía le ganas<br><span class="hl">a la máquina?</span></h2>
+        <p class="lead reveal">Descarga gratis, sin registro y sin internet para jugar.</p>
+        <div class="btn-row reveal">
+          <a class="btn" data-store="ios" href="#descargar">App Store</a>
+          <a class="btn" data-store="android" href="#descargar">Google Play</a>
+        </div>
+        <p class="soon" data-soon>Muy pronto en App Store y Google Play.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-links">
+        <a href="privacy.html">Política de privacidad</a>
+        <a href="terms.html">Términos de uso</a>
+        <a href="support.html">Soporte</a>
+        <a href="../" hreflang="en" lang="en">English</a>
+      </div>
+      <p>App Store es una marca de Apple Inc. Google Play es una marca de Google LLC. Python es una marca de la Python Software Foundation. Fuente JetBrains Mono bajo la <a href="../assets/fonts/OFL.txt">SIL Open Font License</a>.</p>
+      <p>© 2026 Luis Angel Caballero Jardón · Anti-IA</p>
+    </div>
+  </footer>
+  <script src="../js/site.js" defer></script>
+</body>
+</html>

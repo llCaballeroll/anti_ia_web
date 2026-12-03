@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>Anti-IA · Coding puzzles: beat the AI</title>
+  <meta name="description" content="Coding puzzles for programmers. Read Python and JavaScript, find the bug and race the AI. 120 levels, 200 Compile levels, a daily commit and Hotfix. Free on iPhone and Android.">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://llcaballeroll.github.io/anti_ia_web/">
+  <link rel="alternate" hreflang="en" href="https://llcaballeroll.github.io/anti_ia_web/">
+  <link rel="alternate" hreflang="es" href="https://llcaballeroll.github.io/anti_ia_web/es/">
+  <link rel="alternate" hreflang="x-default" href="https://llcaballeroll.github.io/anti_ia_web/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Anti-IA">
+  <meta property="og:title" content="Anti-IA · Coding puzzles: beat the AI">
+  <meta property="og:description" content="Read the code, find the bug, beat the machine. Coding puzzles in Python and JavaScript for iPhone and Android.">
+  <meta property="og:url" content="https://llcaballeroll.github.io/anti_ia_web/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://llcaballeroll.github.io/anti_ia_web/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preload" as="image" href="assets/img/shots/en-level-760.webp" fetchpriority="high">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Anti-IA",
+    "operatingSystem": "iOS, Android",
+    "applicationCategory": "GameApplication",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "author": { "@type": "Person", "name": "Luis Angel Caballero Jardón" },
+    "image": "https://llcaballeroll.github.io/anti_ia_web/assets/img/icon-512.png"
+  }
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <nav class="wrap nav-inner" aria-label="Main">
+      <a class="brand" href="./"><img src="assets/img/icon-180.png" alt="" width="28" height="28">anti<span class="dash">-</span>IA</a>
+      <div class="nav-links">
+        <a href="#levels">Levels</a>
+        <a href="#versus">VS AI</a>
+        <a href="#modes">Modes</a>
+        <a href="support.html">Support</a>
+        <a href="es/" hreflang="es" lang="es">Español</a>
+      </div>
+      <a class="btn" href="#get" data-smart-download>Get the game</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Héroe -->
+    <section class="tile dark glow" aria-labelledby="hero-title">
+      <div class="wrap">
+        <p class="eyebrow">coding puzzles · Python &amp; JavaScript</p>
+        <h1 id="hero-title" class="display reveal">Read the code.<br><span class="hl">Beat the machine.</span></h1>
+        <p class="lead reveal">No autocomplete, no copilots. Just you, the code and an AI that wants to solve it first.</p>
+        <div class="btn-row reveal">
+          <a class="btn" href="#get">Download free</a>
+          <a class="btn ghost" href="#levels">Learn more</a>
+        </div>
+
+        <figure class="ide reveal" role="img" aria-label="A Python puzzle: a = 4, b = a + 3, a = b * 2, print(a - b). The terminal prints 7: three stars.">
+          <div class="ide-bar" aria-hidden="true"><i></i><i></i><i></i><span>variables/level_007.py</span></div>
+          <pre><code><span class="l"><span class="com"># What does this code print?</span></span><span class="l">a = <span class="num">4</span></span><span class="l">b = a + <span class="num">3</span></span><span class="l">a = b * <span class="num">2</span></span><span class="l"><span class="fn">print</span>(a - b)</span></code></pre>
+          <div class="term"><span aria-hidden="true">~ $ </span>python3 level_007.py<br><b>7</b> <span class="ok">✓ 3 stars</span> <span class="cursor" aria-hidden="true"></span></div>
+        </figure>
+      </div>
+      <div class="stage crop">
+        <img class="screen side" src="assets/img/shots/en-home-380.webp" srcset="assets/img/shots/en-home-380.webp 380w, assets/img/shots/en-home-760.webp 760w" sizes="(max-width: 640px) 0px, 240px" alt="Home screen in Black IDE: your dev rank, continue, VS AI and the game modes" width="380" height="826" loading="lazy">
+        <img class="screen" src="assets/img/shots/en-level-760.webp" srcset="assets/img/shots/en-level-380.webp 380w, assets/img/shots/en-level-760.webp 760w" sizes="(max-width: 640px) 72vw, 300px" alt="A level in White IDE: a short Python loop with line numbers, the question “What does this code print?” and a number pad" width="760" height="1651" fetchpriority="high">
+        <img class="screen side" src="assets/img/shots/en-versus-380.webp" srcset="assets/img/shots/en-versus-380.webp 380w, assets/img/shots/en-versus-760.webp 760w" sizes="(max-width: 640px) 0px, 240px" alt="A VS AI round against Senior.ai with the Cut Wi-Fi and 50/50 power-ups" width="380" height="826" loading="lazy">
+      </div>
+    </section>
+
+    <!-- Cómo se juega -->
+    <section class="tile alt" aria-labelledby="play-title">
+      <div class="wrap pad-b">
+        <p class="eyebrow">how to play</p>
+        <h2 id="play-title" class="headline reveal">Think like a dev.<br>Answer like one.</h2>
+        <ol class="steps reveal">
+          <li><strong>What does it print?</strong> <span>Trace every variable in your head and type the output.</span></li>
+          <li><strong>Find the bug.</strong> <span>Tap the line that breaks the program.</span></li>
+          <li><strong>Put it in order.</strong> <span>The lines are shuffled. Sort them so the code runs.</span></li>
+          <li><strong>Big-O.</strong> <span>Pick the time complexity: <code>O(n)</code>, <code>O(log n)</code>, <code>O(n²)</code>…</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Niveles -->
+    <section id="levels" class="tile" aria-labelledby="levels-title">
+      <div class="wrap">
+        <p class="eyebrow">120 levels · 6 folders</p>
+        <h2 id="levels-title" class="headline reveal">From <code class="hl">a = 1</code><br>to the Singularity.</h2>
+        <p class="lead reveal">Loops, lists, recursion, closures, bitwise tricks and classic algorithms. Up to 3 stars per level, with hints and solutions if you get stuck.</p>
+        <ul class="tree reveal" aria-label="Level folders">
+          <li><span>variables/</span><span>variables &amp; operators</span></li>
+          <li><span>control/</span><span>conditions &amp; loops</span></li>
+          <li><span>collections/</span><span>lists, strings &amp; dicts</span></li>
+          <li><span>functions/</span><span>functions &amp; recursion</span></li>
+          <li><span>bits/</span><span>bits &amp; complexity</span></li>
+          <li><span>algorithms/</span><span>algorithms</span></li>
+        </ul>
+        <ul class="uses reveal">
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M9 10h.01M15 10h.01M9 15c2 1.5 4 1.5 6 0"/></svg></span><strong>Spot the hallucination</strong><span>The AI swears that function exists. Does it?</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/><path d="m16 15 4 4M20 15l-4 4"/></svg></span><strong>Catch the prompt injection</strong><span>Find the line hiding orders for the model.</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="12" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span><strong>Build a game with local AI</strong><span>Pick the prompt that really gets the job done.</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="5"/></svg></span><strong>Final boss</strong><span>Every 10 levels there's an AI wink. The last one is the Singularity.</span></li>
+        </ul>
+      </div>
+      <div class="stage crop">
+        <img class="screen" src="assets/img/shots/en-levels-760.webp" srcset="assets/img/shots/en-levels-380.webp 380w, assets/img/shots/en-levels-760.webp 760w" sizes="(max-width: 640px) 72vw, 300px" alt="The level explorer: folders, stars per level and progress" width="760" height="1651" loading="lazy">
+      </div>
+    </section>
+
+    <!-- VS IA -->
+    <section id="versus" class="tile dark versus" aria-labelledby="versus-title">
+      <div class="wrap">
+        <p class="eyebrow">vs_ai.exe</p>
+        <h2 id="versus-title" class="headline reveal">Same puzzle.<br>Who answers first?</h2>
+        <p class="lead reveal">Race the AI in a best-of-5. It thinks, types, gloats… and glitches when it loses.</p>
+        <ul class="rivals reveal">
+          <li><span class="name">Intern.ai</span><br><span class="lvl easy">Easy</span><p>Eager, a bit slow, and sometimes confidently wrong.</p></li>
+          <li><span class="name">Senior.ai</span><br><span class="lvl mid">Medium</span><p>Fast, sharp and a little smug.</p></li>
+          <li><span class="name">Singularity</span><br><span class="lvl hard">Hard</span><p>Barely needs to think. You'll need to.</p></li>
+        </ul>
+        <ul class="uses reveal">
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><path d="M3 3l18 18"/></svg></span><strong>Cut Wi-Fi</strong><span>Freeze the AI for a few seconds.</span></li>
+          <li><span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v16"/></svg></span><strong>50/50</strong><span>Remove two wrong answers.</span></li>
+        </ul>
+      </div>
+      <div class="stage crop">
+        <img class="screen" src="assets/img/shots/en-versus-760.webp" srcset="assets/img/shots/en-versus-380.webp 380w, assets/img/shots/en-versus-760.webp 760w" sizes="(max-width: 640px) 72vw, 300px" alt="Scoreboard against Senior.ai during round 4, with the AI typing its answer" width="760" height="1651" loading="lazy">
+      </div>
+    </section>
+
+    <!-- Más modos -->
+    <section id="modes" class="tile alt" aria-labelledby="modes-title">
+      <div class="wrap">
+        <p class="eyebrow">more ways to play</p>
+        <h2 id="modes-title" class="headline reveal">Compile. Commit.<br>Ship the hotfix.</h2>
+        <ul class="uses reveal">
+          <li><p class="file">compile.py</p><strong>Compile</strong><span>200 levels: fill the gaps with tokens until the test passes.</span></li>
+          <li><p class="file">daily_commit</p><strong>Daily commit</strong><span>One hard puzzle a day and a contribution graph to keep your streak green.</span></li>
+          <li><p class="file">hotfix.sh</p><strong>Hotfix</strong><span>Production is down. Fix as many bugs as you can in 60 seconds.</span></li>
+          <li><p class="file">rank.md</p><strong>Your dev rank</strong><span>From Intern to 10x, with a skill radar you can share. Plus 15 achievements.</span></li>
+        </ul>
+      </div>
+      <div class="stage crop">
+        <img class="screen side" src="assets/img/shots/en-compile-380.webp" srcset="assets/img/shots/en-compile-380.webp 380w, assets/img/shots/en-compile-760.webp 760w" sizes="(max-width: 640px) 0px, 240px" alt="Compile: tokens to drop into the gaps of a function so the test passes" width="380" height="826" loading="lazy">
+        <img class="screen" src="assets/img/shots/en-daily-760.webp" srcset="assets/img/shots/en-daily-380.webp 380w, assets/img/shots/en-daily-760.webp 760w" sizes="(max-width: 640px) 72vw, 300px" alt="Daily commit: streak, commits and a contribution graph" width="760" height="1651" loading="lazy">
+        <img class="screen side" src="assets/img/shots/en-hotfix-380.webp" srcset="assets/img/shots/en-hotfix-380.webp 380w, assets/img/shots/en-hotfix-760.webp 760w" sizes="(max-width: 640px) 0px, 240px" alt="Hotfix: the countdown, a combo and a puzzle to answer fast" width="380" height="826" loading="lazy">
+      </div>
+    </section>
+
+    <!-- IDE Negro / IDE Blanco -->
+    <section aria-label="Designed like an IDE: Black IDE and White IDE themes">
+      <div class="split">
+        <div class="half black">
+          <p class="eyebrow">theme</p>
+          <h3>Black IDE</h3>
+          <p>For late-night sessions. Syntax highlighting, line numbers, a terminal and a status bar.</p>
+          <div class="mini" aria-hidden="true">
+            <pre><code><span class="kw">const</span> xs = [<span class="num">3</span>, <span class="num">1</span>, <span class="num">2</span>];
+<span class="kw">const</span> ys = xs.<span class="fn">map</span>(x =&gt; x * <span class="num">2</span>);
+console.<span class="fn">log</span>(ys[<span class="num">1</span>]);</code></pre>
+            <div class="bar">⌥ main · ✓ 47/120 · UTF-8</div>
+          </div>
+        </div>
+        <div class="half white">
+          <p class="eyebrow">theme</p>
+          <h3>White IDE</h3>
+          <p>Bright and clean for the daytime. Same editor, same focus.</p>
+          <div class="mini" aria-hidden="true">
+            <pre><code><span class="kw">def</span> <span class="fn">f</span>(n):
+    <span class="kw">return</span> n <span class="kw">if</span> n &lt; <span class="num">2</span> <span class="kw">else</span> <span class="fn">f</span>(n-<span class="num">1</span>) + <span class="fn">f</span>(n-<span class="num">2</span>)
+<span class="fn">print</span>(<span class="fn">f</span>(<span class="num">6</span>))</code></pre>
+            <div class="bar">⌥ main · ✓ 47/120 · UTF-8</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cifras -->
+    <section class="tile dark" aria-labelledby="facts-title">
+      <div class="wrap pad-b">
+        <p class="eyebrow">at a glance</p>
+        <h2 id="facts-title" class="headline reveal">Plenty of code<br>to read.</h2>
+        <div class="facts reveal">
+          <div><b>120</b><span>puzzle levels</span></div>
+          <div><b>200</b><span>Compile levels</span></div>
+          <div><b>60s</b><span>to ship a Hotfix</span></div>
+          <div><b>16</b><span>languages</span></div>
+        </div>
+        <p class="note">Original music, sound and haptics. No account and no internet needed to play.</p>
+      </div>
+    </section>
+
+    <!-- Galería -->
+    <section class="tile" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <h2 id="gallery-title" class="headline">Take a closer look.</h2>
+      </div>
+      <div class="gallery">
+        <div class="gallery-track" tabindex="0" role="group" aria-label="Screenshots, scroll sideways">
+          <figure><img class="screen" src="assets/img/shots/en-home-380.webp" alt="" width="380" height="826" loading="lazy"><figcaption>Home</figcaption></figure>
+          <figure><img class="screen" src="assets/img/shots/en-level-380.webp" alt="" width="380" height="826" loading="lazy"><figcaption>What does it print?</figcaption></figure>
+          <figure><img class="screen" src="assets/img/shots/en-versus-380.webp" alt="" width="380" height="826" loading="lazy"><figcaption>VS AI</figcaption></figure>
+          <figure><img class="screen" src="assets/img/shots/en-compile-380.webp" alt="" width="380" height="826" loading="lazy"><figcaption>Compile</figcaption></figure>
+          <figure><img class="screen" src="assets/img/shots/en-hotfix-380.webp" alt="" width="380" height="826" loading="lazy"><figcaption>Hotfix</figcaption></figure>
+          <figure><img class="screen" src="assets/img/shots/en-daily-380.webp" alt="" width="380" height="826" loading="lazy"><figcaption>Daily commit</figcaption></figure>
+          <figure><img class="screen" src="assets/img/shots/en-rank-380.webp" alt="" width="380" height="826" loading="lazy"><figcaption>Your dev rank</figcaption></figure>
+          <figure><img class="screen" src="assets/img/shots/en-levels-380.webp" alt="" width="380" height="826" loading="lazy"><figcaption>120 levels</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacidad -->
+    <section class="tile alt" aria-labelledby="privacy-title">
+      <div class="wrap pad-b">
+        <p class="eyebrow">privacy</p>
+        <h2 id="privacy-title" class="headline reveal">Your progress<br>stays on your phone.</h2>
+        <ul class="privacy-points reveal">
+          <li><strong>No account.</strong> No sign-up, no name, email or phone number.</li>
+          <li><strong>Saved on the device.</strong> Levels, stars, tokens, streaks and achievements live only on your phone.</li>
+          <li><strong>Works offline.</strong> You don't need internet to play.</li>
+          <li><strong>You decide.</strong> Ad consent can be changed at any time in Settings → Ad privacy.</li>
+        </ul>
+        <p class="note">Anti-IA is free to play with ads: a banner while you solve and an ad when you come back to the app. Optional videos give you free tokens. In-app purchases: token packs (for hints, solutions and power-ups) and Remove Ads. Prices are shown in the app in your local currency.</p>
+        <p style="margin-top:24px"><a href="privacy.html">Read the privacy policy</a></p>
+      </div>
+    </section>
+
+    <!-- Descargar -->
+    <section id="get" class="tile dark glow" aria-labelledby="get-title">
+      <div class="wrap pad-b">
+        <p class="eyebrow">iPhone · Android</p>
+        <h2 id="get-title" class="headline reveal">Can you still<br><span class="hl">beat the machine?</span></h2>
+        <p class="lead reveal">Free to download, no sign-up, no internet needed.</p>
+        <div class="btn-row reveal">
+          <a class="btn" data-store="ios" href="#get">App Store</a>
+          <a class="btn" data-store="android" href="#get">Google Play</a>
+        </div>
+        <p class="soon" data-soon>Coming soon to the App Store and Google Play.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="support.html">Support</a>
+        <a href="es/" hreflang="es" lang="es">Español</a>
+      </div>
+      <p>App Store is a trademark of Apple Inc. Google Play is a trademark of Google LLC. Python is a trademark of the Python Software Foundation. JetBrains Mono font under the <a href="assets/fonts/OFL.txt">SIL Open Font License</a>.</p>
+      <p>© 2026 Luis Angel Caballero Jardón · Anti-IA</p>
+    </div>
+  </footer>
+  <script src="js/site.js" defer></script>
+</body>
+</html>
