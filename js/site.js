@@ -1,13 +1,13 @@
 // Anti-IA: enlaces de tienda y aparición suave.
-// Aún NO publicada (dic 2026).
+// Publicada en App Store y Google Play (dic 2026).
 (function () {
   // Cuando el juego esté publicado, pega aquí los enlaces de las tiendas:
   //   ios:     'https://apps.apple.com/app/idXXXXXXXXXX'  (App Store Connect → Información de la app → ID de Apple)
   //   android: 'https://play.google.com/store/apps/details?id=com.luiscaballero.antiia'
   // Mientras estén vacíos, los botones salen desactivados y se ve «Coming soon / Muy pronto».
   var URLS = {
-    ios: '',
-    android: ''
+    ios: 'https://apps.apple.com/app/id6842524393',
+    android: 'https://play.google.com/store/apps/details?id=com.luiscaballero.antiia'
   };
 
   var ua = navigator.userAgent || '';
